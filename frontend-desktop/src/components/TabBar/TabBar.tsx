@@ -1,8 +1,8 @@
 import React from 'react'
 import { CloseOutlined, FileMarkdownOutlined, FileOutlined } from '@ant-design/icons'
-import { useFileStore } from '@/store/fileStore'
+import { useFileStore } from '../../store/fileStore'
 import { message, Modal } from 'antd'
-import '@/types/electron.d'
+import '../../types/electron.d'
 import './TabBar.scss'
 
 const TabBar: React.FC = () => {

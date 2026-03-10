@@ -1,6 +1,6 @@
 import React from 'react'
-import { useFileStore } from '@/store/fileStore'
-import { useSettingsStore } from '@/store/settingsStore'
+import { useFileStore } from '../../store/fileStore'
+import { useSettingsStore } from '../../store/settingsStore'
 import TabBar from '../TabBar/TabBar'
 import Toolbar from '../Toolbar/Toolbar'
 import Editor from '../Editor/Editor'

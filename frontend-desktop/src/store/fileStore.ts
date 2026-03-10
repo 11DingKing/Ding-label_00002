@@ -1,5 +1,5 @@
 import { create } from 'zustand'
-import type { FileItem, OpenFile } from '@/types'
+import type { FileItem, OpenFile } from '../types'
 
 interface FileState {
   rootPath: string | null

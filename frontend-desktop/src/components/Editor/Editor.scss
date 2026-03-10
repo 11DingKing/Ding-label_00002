@@ -1,39 +1,40 @@
+@import "../../styles/variables.scss";
+
 .editor-container {
-  flex: 1;
   overflow: hidden;
-  
+
   .cm-editor {
     height: 100%;
     background-color: var(--editor-bg);
-    
+
     &.cm-focused {
       outline: none;
     }
   }
-  
+
   .cm-scroller {
     overflow: auto;
   }
-  
+
   .cm-gutters {
     background-color: var(--editor-bg);
     color: var(--text-tertiary);
   }
-  
+
   .cm-lineNumbers .cm-gutterElement {
     padding: 0 8px 0 16px;
     min-width: 40px;
     text-align: right;
   }
-  
+
   .cm-cursor {
     border-left-color: $primary-color;
   }
-  
+
   .cm-selectionBackground {
     background-color: rgba($primary-color, 0.2) !important;
   }
-  
+
   &::selection,
   .cm-content ::selection {
     background-color: rgba($primary-color, 0.3);
