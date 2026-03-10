@@ -1,0 +1,107 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-sidebar);
+  border-right: 1px solid var(--border-color);
+  min-width: $sidebar-min-width;
+  max-width: $sidebar-max-width;
+  flex-shrink: 0;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: $toolbar-height;
+  padding: 0 $spacing-md;
+  border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.sidebar-title {
+  font-size: $font-size-sm;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sidebar-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.sidebar-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: $spacing-sm 0;
+}
+
+.tree-item {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  height: 28px;
+  padding-right: $spacing-md;
+  cursor: pointer;
+  transition: background-color $transition-fast;
+  
+  &:hover {
+    background-color: var(--hover-bg);
+  }
+  
+  &.active {
+    background-color: var(--active-bg);
+    
+    .file-name {
+      color: $primary-color;
+    }
+  }
+  
+  &.creating {
+    background-color: var(--hover-bg);
+  }
+}
+
+.file-icon {
+  font-size: 14px;
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+  
+  &.folder {
+    color: #e8a838;
+  }
+  
+  &.markdown {
+    color: $primary-color;
+  }
+}
+
+.file-name {
+  flex: 1;
+  font-size: $font-size-sm;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tree-children {
+  // 子项缩进由 padding-left 控制
+}
+
+.rename-input,
+.create-input {
+  flex: 1;
+  height: 22px;
+  
+  .ant-input {
+    font-size: $font-size-sm;
+    padding: 2px 6px;
+  }
+}

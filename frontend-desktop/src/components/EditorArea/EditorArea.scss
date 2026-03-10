@@ -1,0 +1,45 @@
+.editor-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--bg-primary);
+}
+
+.editor-content {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.editor-pane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--editor-bg);
+  
+  &.full {
+    flex: 1;
+  }
+}
+
+.preview-pane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--preview-bg);
+  border-left: 1px solid var(--border-color);
+  
+  &.full {
+    flex: 1;
+    border-left: none;
+  }
+}
+
+.divider {
+  width: 1px;
+  background-color: var(--border-color);
+  flex-shrink: 0;
+}

@@ -1,0 +1,137 @@
+.welcome-screen {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-secondary);
+  padding: $spacing-xl;
+}
+
+.welcome-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 480px;
+  text-align: center;
+}
+
+.welcome-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, $primary-color 0%, $primary-hover 100%);
+  border-radius: 24px;
+  color: white;
+  margin-bottom: $spacing-xl;
+  box-shadow: 0 8px 32px rgba($primary-color, 0.3);
+}
+
+.welcome-title {
+  margin-bottom: $spacing-sm !important;
+  color: var(--text-primary) !important;
+}
+
+.welcome-subtitle {
+  margin-bottom: $spacing-xxl;
+  font-size: $font-size-lg;
+}
+
+.welcome-actions {
+  display: flex;
+  gap: $spacing-lg;
+  margin-bottom: $spacing-xxl;
+}
+
+.recent-folders {
+  width: 100%;
+  background: var(--bg-primary);
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-xl;
+  border: 1px solid var(--border-color);
+}
+
+.recent-header {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-md;
+  color: var(--text-secondary);
+  font-size: $font-size-sm;
+}
+
+.recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+}
+
+.recent-item {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  padding: $spacing-sm $spacing-md;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: all $transition-fast;
+  
+  &:hover {
+    background: var(--hover-bg);
+    color: $primary-color;
+  }
+  
+  .recent-path {
+    flex: 1;
+    text-align: left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: $font-size-sm;
+  }
+}
+
+.welcome-shortcuts {
+  width: 100%;
+  
+  .shortcuts-title {
+    display: block;
+    margin-bottom: $spacing-md;
+    font-size: $font-size-sm;
+  }
+}
+
+.shortcuts-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-sm;
+}
+
+.shortcut-item {
+  display: flex;
+  align-items: center;
+  gap: $spacing-xs;
+  font-size: $font-size-sm;
+  color: var(--text-secondary);
+  
+  kbd {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 22px;
+    padding: 0 $spacing-xs;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: $radius-sm;
+    font-family: $font-family;
+    font-size: $font-size-xs;
+    color: var(--text-primary);
+  }
+  
+  span {
+    margin-left: $spacing-sm;
+  }
+}

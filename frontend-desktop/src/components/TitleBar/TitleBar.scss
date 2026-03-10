@@ -1,0 +1,75 @@
+.titlebar {
+  display: flex;
+  align-items: center;
+  height: $titlebar-height;
+  background-color: var(--titlebar-bg);
+  border-bottom: 1px solid var(--border-color);
+  padding: 0 $spacing-sm;
+  flex-shrink: 0;
+}
+
+.titlebar-left {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.app-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: $primary-color;
+}
+
+.titlebar-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.titlebar-title {
+  font-size: $font-size-sm;
+  color: var(--text-secondary);
+  max-width: 400px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.titlebar-right {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.titlebar-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 28px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  border-radius: $radius-sm;
+  transition: all $transition-fast;
+  font-size: 12px;
+  
+  &:hover {
+    background: var(--hover-bg);
+    color: var(--text-primary);
+  }
+  
+  &.close-btn:hover {
+    background: $error-color;
+    color: white;
+  }
+  
+  &.theme-btn {
+    margin-right: $spacing-sm;
+  }
+}

@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: $font-family;
+  font-size: $font-size-base;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// 亮色主题
+.theme-light {
+  --bg-primary: #{$light-bg};
+  --bg-secondary: #{$light-bg-secondary};
+  --bg-sidebar: #{$light-sidebar};
+  --border-color: #{$light-border};
+  --text-primary: #{$light-text};
+  --text-secondary: #{$light-text-secondary};
+  --text-tertiary: #{$light-text-tertiary};
+  --titlebar-bg: #{$light-sidebar};
+  --editor-bg: #{$light-bg};
+  --preview-bg: #{$light-bg-secondary};
+  --hover-bg: rgba(0, 0, 0, 0.04);
+  --active-bg: rgba(0, 0, 0, 0.08);
+  --scrollbar-thumb: rgba(0, 0, 0, 0.2);
+  --scrollbar-track: transparent;
+  
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+// 暗色主题
+.theme-dark {
+  --bg-primary: #{$dark-bg};
+  --bg-secondary: #{$dark-bg-secondary};
+  --bg-sidebar: #{$dark-sidebar};
+  --border-color: #{$dark-border};
+  --text-primary: #{$dark-text};
+  --text-secondary: #{$dark-text-secondary};
+  --text-tertiary: #{$dark-text-tertiary};
+  --titlebar-bg: #{$dark-bg-secondary};
+  --editor-bg: #{$dark-bg};
+  --preview-bg: #{$dark-bg-secondary};
+  --hover-bg: rgba(255, 255, 255, 0.05);
+  --active-bg: rgba(255, 255, 255, 0.1);
+  --scrollbar-thumb: rgba(255, 255, 255, 0.2);
+  --scrollbar-track: transparent;
+  
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+  
+  &:hover {
+    background: var(--scrollbar-thumb);
+    opacity: 0.8;
+  }
+}
+
+// 选中文本
+::selection {
+  background-color: rgba($primary-color, 0.3);
+}
+
+// 禁止选中
+.no-select {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+// 可拖拽区域
+.draggable {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+// 文本省略
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// 图标按钮
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: transparent;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: all $transition-fast;
+  
+  &:hover {
+    background: var(--hover-bg);
+    color: var(--text-primary);
+  }
+  
+  &:active {
+    background: var(--active-bg);
+  }
+  
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

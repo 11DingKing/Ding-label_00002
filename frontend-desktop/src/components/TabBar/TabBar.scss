@@ -1,0 +1,103 @@
+.tab-bar {
+  display: flex;
+  align-items: center;
+  height: $tab-height;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.tabs-container {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  
+  &::-webkit-scrollbar {
+    height: 3px;
+  }
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: $spacing-xs;
+  height: 100%;
+  padding: 0 $spacing-md;
+  padding-right: $spacing-sm;
+  border-right: 1px solid var(--border-color);
+  cursor: pointer;
+  background-color: transparent;
+  transition: background-color $transition-fast;
+  flex-shrink: 0;
+  max-width: 180px;
+  
+  &:hover {
+    background-color: var(--hover-bg);
+    
+    .tab-close {
+      opacity: 1;
+    }
+  }
+  
+  &.active {
+    background-color: var(--bg-primary);
+    border-bottom: 2px solid $primary-color;
+    margin-bottom: -1px;
+    
+    .tab-name {
+      color: var(--text-primary);
+    }
+    
+    .tab-close {
+      opacity: 1;
+    }
+  }
+}
+
+.tab-icon {
+  font-size: 14px;
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+  
+  &.markdown {
+    color: $primary-color;
+  }
+}
+
+.tab-name {
+  font-size: $font-size-sm;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  
+  .modified-dot {
+    color: $primary-color;
+    margin-right: 4px;
+  }
+}
+
+.tab-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border: none;
+  background: transparent;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  color: var(--text-tertiary);
+  opacity: 0;
+  transition: all $transition-fast;
+  flex-shrink: 0;
+  font-size: 10px;
+  
+  &:hover {
+    background-color: var(--active-bg);
+    color: var(--text-primary);
+  }
+}

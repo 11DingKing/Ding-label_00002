@@ -1,0 +1,259 @@
+.preview-container {
+  flex: 1;
+  overflow: auto;
+  padding: $spacing-xl;
+  background-color: var(--preview-bg);
+}
+
+.markdown-body {
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: $font-family;
+  font-size: $font-size-base;
+  line-height: 1.8;
+  color: var(--text-primary);
+  
+  // 标题
+  h1, h2, h3, h4, h5, h6 {
+    margin-top: 24px;
+    margin-bottom: 16px;
+    font-weight: 600;
+    line-height: 1.25;
+    color: var(--text-primary);
+    
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+  
+  h1 {
+    font-size: 2em;
+    padding-bottom: 0.3em;
+    border-bottom: 1px solid var(--border-color);
+  }
+  
+  h2 {
+    font-size: 1.5em;
+    padding-bottom: 0.3em;
+    border-bottom: 1px solid var(--border-color);
+  }
+  
+  h3 { font-size: 1.25em; }
+  h4 { font-size: 1em; }
+  h5 { font-size: 0.875em; }
+  h6 { font-size: 0.85em; color: var(--text-secondary); }
+  
+  // 段落
+  p {
+    margin-top: 0;
+    margin-bottom: 16px;
+  }
+  
+  // 链接
+  a {
+    color: $primary-color;
+    text-decoration: none;
+    
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+  
+  // 强调
+  strong {
+    font-weight: 600;
+  }
+  
+  em {
+    font-style: italic;
+  }
+  
+  del {
+    color: var(--text-secondary);
+  }
+  
+  // 列表
+  ul, ol {
+    margin-top: 0;
+    margin-bottom: 16px;
+    padding-left: 2em;
+  }
+  
+  li {
+    margin-bottom: 4px;
+    
+    > p {
+      margin-bottom: 8px;
+    }
+    
+    + li {
+      margin-top: 4px;
+    }
+  }
+  
+  // 引用
+  blockquote {
+    margin: 0 0 16px;
+    padding: 0 1em;
+    color: var(--text-secondary);
+    border-left: 4px solid var(--border-color);
+    
+    > :first-child {
+      margin-top: 0;
+    }
+    
+    > :last-child {
+      margin-bottom: 0;
+    }
+  }
+  
+  // 代码
+  code {
+    font-family: $font-family-mono;
+    font-size: 0.9em;
+    padding: 0.2em 0.4em;
+    margin: 0;
+    background-color: var(--hover-bg);
+    border-radius: $radius-sm;
+  }
+  
+  pre {
+    margin-top: 0;
+    margin-bottom: 16px;
+    padding: 16px;
+    overflow: auto;
+    font-size: 0.9em;
+    line-height: 1.45;
+    background-color: var(--bg-secondary);
+    border-radius: $radius-md;
+    
+    code {
+      padding: 0;
+      margin: 0;
+      background-color: transparent;
+      border-radius: 0;
+      font-size: inherit;
+    }
+  }
+  
+  // 表格
+  table {
+    width: 100%;
+    margin-bottom: 16px;
+    border-collapse: collapse;
+    border-spacing: 0;
+    overflow: auto;
+  }
+  
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+  }
+  
+  th {
+    font-weight: 600;
+    background-color: var(--bg-secondary);
+  }
+  
+  tr:nth-child(2n) {
+    background-color: var(--hover-bg);
+  }
+  
+  // 分割线
+  hr {
+    height: 1px;
+    margin: 24px 0;
+    background-color: var(--border-color);
+    border: 0;
+  }
+  
+  // 图片
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: $radius-md;
+  }
+  
+  // 任务列表
+  .task-list-item {
+    list-style-type: none;
+    
+    input[type="checkbox"] {
+      margin-right: 8px;
+    }
+  }
+}
+
+// 代码高亮主题
+.hljs {
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+// 亮色主题代码高亮
+.light .hljs {
+  color: #24292e;
+  
+  .hljs-comment,
+  .hljs-quote {
+    color: #6a737d;
+  }
+  
+  .hljs-keyword,
+  .hljs-selector-tag {
+    color: #d73a49;
+  }
+  
+  .hljs-string,
+  .hljs-attr {
+    color: #032f62;
+  }
+  
+  .hljs-number,
+  .hljs-literal {
+    color: #005cc5;
+  }
+  
+  .hljs-title,
+  .hljs-section {
+    color: #6f42c1;
+  }
+  
+  .hljs-built_in {
+    color: #e36209;
+  }
+}
+
+// 暗色主题代码高亮
+.dark .hljs {
+  color: #e1e4e8;
+  
+  .hljs-comment,
+  .hljs-quote {
+    color: #6a737d;
+  }
+  
+  .hljs-keyword,
+  .hljs-selector-tag {
+    color: #f97583;
+  }
+  
+  .hljs-string,
+  .hljs-attr {
+    color: #9ecbff;
+  }
+  
+  .hljs-number,
+  .hljs-literal {
+    color: #79b8ff;
+  }
+  
+  .hljs-title,
+  .hljs-section {
+    color: #b392f0;
+  }
+  
+  .hljs-built_in {
+    color: #ffab70;
+  }
+}

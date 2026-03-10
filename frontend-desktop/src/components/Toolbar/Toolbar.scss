@@ -1,0 +1,47 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: $toolbar-height;
+  padding: 0 $spacing-sm;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.toolbar-left,
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-height: 28px;
+}
+
+.toolbar-left {
+  flex: 1;
+}
+
+.toolbar-right {
+  flex-shrink: 0;
+}
+
+.toolbar {
+  .ant-btn {
+    color: var(--text-secondary);
+    
+    &:hover {
+      color: var(--text-primary);
+      background-color: var(--hover-bg);
+    }
+    
+    &:disabled {
+      color: var(--text-tertiary);
+    }
+  }
+  
+  .ant-divider-vertical {
+    height: 20px;
+    margin: 0 $spacing-xs;
+    border-color: var(--border-color);
+  }
+}
