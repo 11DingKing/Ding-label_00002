@@ -1,5 +1,6 @@
+@import "../../styles/variables.scss";
+
 .titlebar {
-  display: flex;
   align-items: center;
   height: $titlebar-height;
   background-color: var(--titlebar-bg);

@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
-import type { AppSettings, ThemeMode, PreviewMode } from '@/types'
+import type { AppSettings, ThemeMode, PreviewMode } from '../types'
 
 interface SettingsState {
   settings: AppSettings

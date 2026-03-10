@@ -1,5 +1,6 @@
+@import "../../styles/variables.scss";
+
 .tab-bar {
-  display: flex;
   align-items: center;
   height: $tab-height;
   background-color: var(--bg-secondary);

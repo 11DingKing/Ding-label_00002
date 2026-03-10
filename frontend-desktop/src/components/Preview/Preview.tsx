@@ -1,8 +1,8 @@
 import React, { useMemo } from 'react'
 import MarkdownIt from 'markdown-it'
 import hljs from 'highlight.js'
-import { useSettingsStore } from '@/store/settingsStore'
-import '@/types/electron.d'
+import { useSettingsStore } from '../../store/settingsStore'
+import '../../types/electron.d'
 import './Preview.scss'
 
 interface PreviewProps {

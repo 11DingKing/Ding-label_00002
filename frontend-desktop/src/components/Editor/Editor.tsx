@@ -2,10 +2,10 @@ import React, { useCallback, useEffect, useRef } from 'react'
 import CodeMirror from '@uiw/react-codemirror'
 import { markdown, markdownLanguage } from '@codemirror/lang-markdown'
 import { EditorView } from '@codemirror/view'
-import { useFileStore } from '@/store/fileStore'
-import { useSettingsStore } from '@/store/settingsStore'
+import { useFileStore } from '../../store/fileStore'
+import { useSettingsStore } from '../../store/settingsStore'
 import { message } from 'antd'
-import '@/types/electron.d'
+import '../../types/electron.d'
 import './Editor.scss'
 
 const Editor: React.FC = () => {
